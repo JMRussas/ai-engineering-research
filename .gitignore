@@ -1,0 +1,11 @@
+# Office temp files
+~$*
+~WRL*
+*.tmp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Working drafts (keep only published PDFs in repo)
+*.docx
