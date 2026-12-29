@@ -18,7 +18,7 @@ The central finding across all of this work: **AI amplifies whatever process you
 
 | Paper | Date | Summary |
 |-------|------|---------|
-| [Faster Isn't Better](papers/faster-isnt-better/) ([PDF](papers/faster-isnt-better/Faster-Isnt-Better.pdf)) | 2026 | Engineering discipline as the missing layer in AI-augmented development. Synthesizes METR, DORA, GitClear, CodeRabbit, and Faros AI findings with practitioner data from six projects. |
+| [Faster Isn't Better](papers/faster-isnt-better/) ([PDF](papers/faster-isnt-better/Faster-Isnt-Better.pdf)) | 2026 | Engineering discipline as the missing layer in AI-augmented development. Synthesizes METR, DORA, GitClear, CodeRabbit, and Faros AI findings with single-practitioner (n=1) observations from six projects. v1.2 (Dec 2026); revision history on the paper page. |
 
 ## Thesis (Forthcoming)
 
