@@ -39,7 +39,7 @@ The core argument: the defects AI introduces are not bugs that better models wil
 
 **v1.2 (December 29, 2026):** four further corrections. No findings or recommendations changed.
 
-1. **METR perception gap.** v1.0 and v1.1 said developers "still felt faster in subsequent sessions" after being shown their own data. METR did not report that. METR reported that, after the study, developers still believed AI had sped them up by about 20%. The text now says that. Figure 1 is the original image, and its middle bar is still labeled "while working"; read that bar as the post-study estimate.
+1. **METR perception gap.** v1.0 and v1.1 said developers "still felt faster in subsequent sessions" after being shown their own data. METR did not report that. METR reported that, after the study, developers still believed AI had sped them up by about 20%. The text now says that. Figure 1 was redrawn in v1.2 so its middle bar reads "Developer Belief (after the study)"; the SVG source is in `figures/`.
 2. **METR follow-up quote.** The "head's going to explode" remark was attributed to a developer from the original 2025 cohort. METR attributes it to a developer in the new 2026 study. Corrected.
 3. **"528 contributions."** Earlier versions reused the orchestration engine's test count (528 tests) as if it were a count of AI-generated contributions. The sentence now refers to the volume of AI-generated code in general, with no count.
 4. **"65% reduction."** The abstract and this page summarized an estimated drop from 30–40% to 10–15% as "approximately a 65% reduction." Dividing one estimate by another produced false precision. The ranges are now stated as estimates with no derived percentage.
